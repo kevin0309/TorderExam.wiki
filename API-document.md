@@ -4,7 +4,7 @@
 #### header
 - `Content-Type`: application/json
 - 회원 인증이 필요한 API의 경우 다음과 같은 header를 요구함  
-    key|type|value
+  key|type|value
     ---|---|---
     `api-key`|String|'Bearer {JWT token}'
 - `api-key` value의 예시

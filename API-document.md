@@ -3,7 +3,7 @@
 ### Request 형식
 #### header
 - `Content-Type`: application/json
-- 회원 인증이 필요한 API의 경우 다음과 같은 header를 요구함
+- 회원 인증이 필요한 API의 경우 다음과 같은 header를 요구함<br>
     key|type|value
     ---|---|---
     `api-key`|String|'Bearer {JWT token}'

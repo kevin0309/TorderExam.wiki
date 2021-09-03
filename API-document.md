@@ -4,9 +4,9 @@
 #### header
 - `Content-Type`: application/json
 - 회원 인증이 필요한 API의 경우 다음과 같은 header를 요구함<br>
-    key|type|value
-    ---|---|---
-    `api-key`|String|'Bearer {JWT token}'
+    |key|type|value|
+    |---|---|---|
+    |`api-key`|String|'Bearer {JWT token}'|
 - `api-key` value의 예시
     ```
     Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJyb2xlcyI6WyJST0xFX0FETUlOIl0sImlzcyI6InRvcmRlci1leGFtLVlIIiwiZXhwIjoxNjMwMzQ1ODI0LCJpYXQiOjE2MzAzNDIyMjQsInVzZXJJZCI6InRlc3RlciJ9.8O0qHDSwBddiDxMgFWEWX54kRv2Jk2s15e31KzitcFqPCX6aUtdNMegq_gnRWqra8KnsZMYgf7YVcByjowhMXw

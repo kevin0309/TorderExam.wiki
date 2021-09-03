@@ -3,7 +3,7 @@
 ### Request 형식
 #### header
 - `Content-Type`: application/json
-- 회원 인증이 필요한 API의 경우 다음과 같은 header를 요구함<br>
+- 회원 인증이 필요한 API의 경우 다음과 같은 header를 요구함
     |key|type|value|
     |---|---|---|
     |`api-key`|String|'Bearer {JWT token}'|
@@ -17,7 +17,7 @@
 - `Content-Type`: application/json;charset=UTF-8
 #### body
 - 데이터 형식은 다음과 같음
-    key|type|value
+    |key|type|value|
     ---|---|---
     `response`|(AnyType)|요청에 대응하는 결과 / 응답실패시 null
     `error`|Object|응답실패시 HTTP 에러코드 및 실패원인 / 응답성공시 null

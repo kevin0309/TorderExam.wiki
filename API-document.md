@@ -60,22 +60,22 @@
     > 사용자 회원가입
 - Auth : 비회원
 - End-point
-    method|URI
+    |method|URI|
     ---|---
     `PUT`|/api/user/join
 - Request
-    key|type|value
+    |key|type|value|
     ---|---|---
     `id`|String|
     `pw`|String|
     `pw_confirm`|String|
 - Request value constraints
-    key|desc|regex
+    |key|desc|regex|
     ---|---|---
     `id`|(중복X)영문(소문자)으로 시작하고 영문(소문자), 숫자를 포함하여 5~20자 제한|`^[a-z][a-z\|_\|\\-\|0-9]{4,19}$`
     `pw`|8자 이상 영문 대문자, 영문 소문자, 숫자, 특문 모두 포함하도록 제한|`^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,}$`
 - Response
-    key|type|value
+    |key|type|value|
     ---|---|---
     `id`|String|
     `is_success`|boolean|성공시 true
@@ -84,16 +84,16 @@
     > 사용자 로그인
 - Auth : 비회원
 - End-point
-    method|URI
+    |method|URI|
     ---|---
     `POST`|/api/user/login
 - Request
-    key|type|value
+    |key|type|value|
     ---|---|---
     `id`|String|
     `pw`|String|
 - Response
-    key|type|value
+    |key|type|value|
     ---|---|---
     {response}|String|JWT token
 ### USR003
@@ -101,21 +101,21 @@
     > 사용자 정보 수정
 - Auth : 회원
 - End-point
-    method|URI
+    |method|URI|
     ---|---
     `POST`|/api/user/info
 - Request
-    key|type|value
+    |key|type|value|
     ---|---|---
     `pw`|String|
     `pw_confirm`|String|
 - Request value constraints
-    key|desc|regex
+    |key|desc|regex|
     ---|---|---
     `pw`|8자 이상 영문 대문자, 영문 소문자, 숫자, 특문 모두 포함하도록 제한|```^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,}$```
     `pw`|이전에 사용했던 비밀번호는 다시 사용할 수 없음|
 - Response
-    key|type|value
+    |key|type|value|
     ---|---|---
     `id`|String|
     `is_success`|boolean|성공시 true
@@ -126,24 +126,24 @@
     > 모든 메뉴를 메뉴종류에 맞게 트리구조로 조회
 - Auth : 회원
 - End-point
-    method|URI
+    |method|URI|
     ---|---
     `GET`|/api/menu/tree
 - Request
-    key|type|value
+    |key|type|value|
     ---|---|---
 - Response
-    key|type|value
+    |key|type|value|
     ---|---|---
     {response}|Object(TreeNodeObject)|
     - TreeNodeObject
-        key|type|value
+        |key|type|value|
         ---|---|---
         `desc`|String|메뉴종류 설명
         `children`|Array(TreeNodeObject)|자식노드 리스트
         `menus`|Array(MenuObject)|메뉴(음식) 리스트
         - MenuObject
-            key|type|value
+            |key|type|value|
             ---|---|---
             `seq`|int|
             `name`|String|
@@ -297,20 +297,20 @@
     > 새로운 주문을 삽입
 - Auth : 회원
 - End-point
-    method|URI
+    |method|URI|
     ---|---
     `PUT`|/api/menu/order
 - Request
-    key|type|value
+    |key|type|value|
     ---|---|---
     `menus`|Array(MenuObject)|
     - MenuObject
-        key|type|value
+        |key|type|value|
         ---|---|---
         `menu_seq`|int|
         `qtt`|int|
 - Response
-    key|type|value
+    |key|type|value|
     ---|---|---
     {response}|boolean|성공시 true
 ### MNU003
@@ -318,29 +318,29 @@
     > 주문접수 상태인 주문목록을 조회
 - Auth : 회원
 - End-point
-    method|URI
+    |method|URI|
     ---|---
     `GET`|/api/menu/order
 - Request
-    key|type|value
+    |key|type|value|
     ---|---|---
 - Response
-    key|type|value
+    |key|type|value|
     ---|---|---
     `orders`|Array(OrderObject)|
     - OrderObject
-        key|type|value
+        |key|type|value|
         ---|---|---
         `timestamp`|String|주문한 시각
         `status`|String|
         `order_menus`|Array(OrderMenuObject)|
         - OrderMenuObject
-            key|type|value
+            |key|type|value|
             ---|---|---
             `menu`|Object(MenuObject)|
             `qtt`|int|
             - MenuObject
-                key|type|value
+                |key|type|value|
                 ---|---|---
                 `seq`|int|
                 `name`|String|
@@ -392,23 +392,23 @@
     > 주문목록을 기반으로 계산서 조회
 - Auth : 회원
 - End-point
-    method|URI
+    |method|URI|
     ---|---
     `GET`|/api/menu/payment
 - Request
-    key|type|value
+    |key|type|value|
     ---|---|---
 - Response
-    key|type|value
+    |key|type|value|
     ---|---|---
     {response}|Array(OrderMenuObject)|
     - OrderMenuObject
-        key|type|value
+        |key|type|value|
         ---|---|---
         `menu`|Object(MenuObject)|
         `qtt`|int|
         - MenuObject
-            key|type|value
+            |key|type|value|
             ---|---|---
             `seq`|int|
             `name`|String|
@@ -452,14 +452,14 @@
     > 계산서를 기반으로 결제요청을 생성
 - Auth : 회원
 - End-point
-    method|URI
+    |method|URI|
     ---|---
     `PUT`|/api/menu/payment
 - Request
-    key|type|value
+    |key|type|value|
     ---|---|---
 - Response
-    key|type|value
+    |key|type|value|
     ---|---|---
     `seq`|int|
     `total_price`|int|
